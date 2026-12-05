@@ -1,0 +1,2 @@
+"""PayfoxXGamer Bot package."""
+
